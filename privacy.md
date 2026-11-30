@@ -6,7 +6,7 @@ permalink: /privacy/
 # Groove Privacy Policy
 
 Effective date: November 25, 2026
-Last updated: November 25, 2026
+Last updated: November 30, 2026
 
 Groove is a habit, task, focus-timer and study-planning app. It is run by Sean Holmes, an individual in the United States ("I", "we", "Groove"). Contact: groovesupportsyou@gmail.com.
 
@@ -26,6 +26,7 @@ Groove is for people aged 16 and over. You confirm this when you sign up. Groove
 
 **Content you create**
 - Tasks: title, notes, label, category, due date, reminder time, estimate, priority flags, recurrence, status and completion time.
+- Assignment plans: if you use the assignment planner and accept a plan, Groove stores the plan's title, whether it came from an assignment or a syllabus, its due date, and the steps you accepted (each step is saved as an ordinary task). The text you pasted and any files you uploaded are not stored (see section 5).
 - Habits: name, a smaller "tiny" version, schedule days, target and reminder times, anchor text, start date, paused or archived dates, and a daily log of when you did each habit.
 - Routines (names and steps) and the dates you completed them.
 - Focus sessions: which technique you used (such as Pomodoro, 52/17, Flowtime or a study method), planned and actual minutes, start and end times, your intention text, an outcome (yes, partly, no), and a linked task if you chose one.
@@ -34,17 +35,17 @@ Groove is for people aged 16 and over. You confirm this when you sign up. Groove
 **Settings**
 - Week start, grace-day allowance, notification, review-day and review-time preferences, timer settings, onboarding status, and your AI consent and sharing choices (with the time you gave consent).
 
-**AI usage records** (only if you use AI features): the kind of request (plan my day, prioritize, summarize my week), whether it succeeded, the model used, token counts, response time, and the AI's response. Responses are kept for 30 days and then cleared; the small usage record (no content) stays so rate limits work. Your prompt is not stored by Groove.
+**AI usage records** (only if you use AI features): the kind of request (plan my day, prioritize, summarize my week, plan an assignment, and whether a file was included), whether it succeeded, the model used, token counts, response time, and the AI's response. Responses are kept for 30 days and then cleared; the small usage record (no content) stays so rate limits work. Your prompt is not stored by Groove.
 
 **Security and account-event records:** a short log of events such as "data exported", "AI consent granted or withdrawn" and "account deletion requested", with a timestamp and no content.
 
 **Stored only on your phone (never sent to Groove servers)**
 - Study notes you write during a focus session.
 - Local app preferences and a small queue of focus sessions waiting to upload when you are offline
-- Your device calendar events. If you allow calendar access, Groove reads your events on the device to show them next to your tasks. They are not uploaded to Groove servers and are not sent to the AI provider.
+- Your device calendar events. If you allow calendar access, Groove reads your events on the device to show them next to your tasks. They are not uploaded to Groove servers and are not sent to the AI provider. If you turn on calendar sync, Groove also writes your planned steps and timed tasks as events into the calendar you choose on your phone (for example a Google or iCloud calendar already set up on the phone). Groove tags the events it creates and removes only those. If that calendar is a Google or iCloud calendar, your phone and that provider sync the events under their own privacy terms; Groove does not connect to Google or Apple servers itself.
 - Notification schedules. Reminders are local notifications created on your phone; Groove does not use a push-notification server
 
-**What Groove does not collect:** your location, contacts, photos, microphone or camera data, health data, or payment details. Groove has no advertising or analytics SDK and no crash-reporting service today Please do not put sensitive information (health, financial account numbers, passwords) into task titles, notes or reflections.
+**What Groove does not collect:** your location, contacts, microphone or camera data, your photo library (only the specific files you choose to give the assignment planner are used, see section 5), health data, or payment details. Groove has no advertising or analytics SDK and no crash-reporting service today Please do not put sensitive information (health, financial account numbers, passwords) into task titles, notes or reflections.
 
 ## 3. How Groove uses data
 
@@ -73,6 +74,7 @@ These providers act on my instructions and under their own terms. I will disclos
 - AI is off by default. Groove makes no AI request until you read the consent screen and agree. You can withdraw consent in Settings at any time; AI calls stop immediately.
 - When you ask for an AI feature, the Groove server sends Anthropic the data that feature needs: for planning and prioritizing, your open task titles, due dates, estimates and priority flags, and your habit names and schedules For the weekly summary, the week's tasks, habits, habit logs and focus-session totals. Your weekly reflections are sent only if you separately switch that on. Finance data is never sent. Your device calendar events and study notes are never sent.
 - Your email address, name and user ID are not put in the AI request
+- **Assignment planner:** if you use it, the text you paste or type, and any PDF or photos you choose to upload, are sent to Anthropic to produce a plan (a list of small, dated steps). Groove does not store your uploaded files or the text extracted from them: they are processed in memory and discarded when the request ends. Groove stores only the plan you accept (step titles, dates and notes) and the AI's response for up to 30 days. Please do not upload documents containing sensitive personal information about other people. Your Settings can turn AI off at any time.
 - AI answers are suggestions. Nothing changes in your account unless you tap to accept it.
 - Retention at Groove: the AI's response is stored for 30 days and then removed. You can delete stored AI history from the app
 - Retention and training at Anthropic: Anthropic's published privacy center says that for API customers it automatically deletes inputs and outputs from its backend within 30 days, with exceptions (for example flagged policy violations, or where the law requires). Anthropic's Commercial Terms say Anthropic may not train models on customer content submitted through its services. These are Anthropic's statements and can change; see [Anthropic's terms and privacy center](https://www.anthropic.com/legal/commercial-terms) and [privacy.claude.com](https://privacy.claude.com).
@@ -112,7 +114,7 @@ Groove is for ages 16 and over. It is not directed at children, has no child acc
 
 ## 11. Changes to this policy
 
-If I change this policy in a way that matters, I will update the date above and tell you in the app or by email before the change applies. Past versions are kept at available on request.
+If I change this policy in a way that matters, I will update the date above and tell you in the app or by email before the change applies. Past versions are available on request.
 
 ## 12. Contact
 
