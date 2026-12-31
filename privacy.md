@@ -6,7 +6,7 @@ permalink: /privacy/
 # Groove Privacy Policy
 
 Effective date: November 25, 2026
-Last updated: December 3, 2026
+Last updated: December 31, 2026
 
 Groove is a habit, task, focus-timer and study-planning app. It is run by Sean Holmes, an individual in the United States ("I", "we", "Groove"). Contact: groovesupportsyou@gmail.com.
 
@@ -27,6 +27,7 @@ Groove is for people aged 16 and over. You confirm this when you sign up. Groove
 **Content you create**
 - Tasks: title, notes, label, category, due date, reminder time, estimate, priority flags, recurrence, status and completion time.
 - Assignment plans: if you use the assignment planner and accept a plan, Groove stores the plan's title, whether it came from an assignment or a syllabus, its due date, and the steps you accepted (each step is saved as an ordinary task). The text you pasted and any files you chose are not stored (see section 5).
+- Imported tasks: if you add tasks from a syllabus scan, a brain dump or a calendar link, Groove stores the tasks you choose to add (such as name, class, date and time). Each one also gets short scrambled codes, so that importing again does not add it twice. The codes contain no readable text.
 - Habits: name, a smaller "tiny" version, schedule days, target and reminder times, anchor text, start date, paused or archived dates, and a daily log of when you did each habit.
 - Routines (names and steps) and the dates you completed them.
 - Focus sessions: which technique you used (such as Pomodoro, 52/17, Flowtime or a study method), planned and actual minutes, start and end times, your intention text, an outcome (yes, partly, no), and a linked task if you chose one.
@@ -35,9 +36,9 @@ Groove is for people aged 16 and over. You confirm this when you sign up. Groove
 **Settings**
 - Week start, grace-day allowance, notification, review-day and review-time preferences, timer settings, onboarding status, and your AI consent and sharing choices (with the time you gave consent).
 
-**Purchase records** (Groove Plus): your plan (monthly, yearly or semester pass), its status and dates, whether it will renew, which store it came from, whether it is a test purchase, store transaction identifiers for semester passes, and a log of purchase events (event identifier, type, product and time). Groove does not receive your payment card details. See section 4 for the purchase provider.
+**Purchase records** (Groove Plus): your plan (monthly, yearly or semester pass), its status and dates, whether it will renew, whether you are in a free trial and when it ends, whether you have used the syllabus scan included in the trial, which store it came from, whether it is a test purchase, store transaction identifiers for semester passes, and a log of purchase events (event identifier, type, product and time). Groove does not receive your payment card details. See section 4 for the purchase provider.
 
-**AI usage records** (only if you use AI features): the kind of request (plan my day, prioritize, summarize my week, plan an assignment, and whether a file was included), whether it succeeded, the model used, token counts, response time, the AI's response, and, for assignment plans, an estimated cost and monthly counts used to apply usage limits. Responses are kept for 30 days and then cleared; the small usage record (no content) stays so limits work. Your prompt is not stored by Groove.
+**AI usage records** (only if you use AI features): the kind of request (plan my day, prioritize, summarize my week, plan an assignment or scan a syllabus, sort a brain dump, and whether a file was included), whether it succeeded, the model used, token counts, response time, the AI's response, and, for assignment plans and syllabus scans, an estimated cost and monthly counts used to apply usage limits. Responses are kept for 30 days and then cleared; the small usage record (no content) stays so limits work. Your prompt is not stored by Groove.
 
 **Friends data** (only where Friends is available, and only if you join it): see section 5A.
 
@@ -48,11 +49,12 @@ Groove is for people aged 16 and over. You confirm this when you sign up. Groove
 - Local app preferences and calendar sync settings.
 - A small queue of focus sessions waiting to upload when you are offline is also held on your phone; those sessions are sent to Groove once they upload.
 - Your device calendar events. If you allow calendar access, Groove reads your events on the device to show them next to your tasks. They are not uploaded to Groove servers and are not sent to the AI provider.
+- Calendar link (Groove Plus, optional). If you add the private calendar link from your school or work, it is kept in your phone's secure storage and is not sent to Groove's servers or the AI provider. Your phone downloads the calendar directly from the site that hosts it, so that site sees a request from your phone. Groove uses only event names, dates, times, time zones and repeat rules. Only the events you choose to add are sent to Groove, and they are stored as tasks. Your phone also keeps scrambled codes of events it has already shown you.
 - Reminders are notifications created on your phone.
 
 **Calendar sync** (optional, off until you turn it on, for all timed tasks and planned steps or for a particular plan): Groove writes events into the calendar you choose on your phone. Each event has the task's title, its date or time, and an internal tag. Groove updates or removes the events it added as your tasks change, and leaves your other events alone. If that calendar belongs to a Google, iCloud or other online account, your phone and that provider may sync the events, including task titles, under their own privacy terms.
 
-**What Groove does not collect:** your location, your phone's contacts, microphone or camera data, your photo library (only the specific files you choose to give the assignment planner are used, see section 5), health data, or payment card details. Groove has no advertising or analytics SDK and no crash-reporting service today. Please do not put sensitive information (health, financial account numbers, passwords) into task titles, notes, reflections or messages.
+**What Groove does not collect:** your location, your phone's contacts, microphone or camera data, your photo library (only the specific files you choose to give the assignment planner or the syllabus scan are used, see section 5), health data, or payment card details. Groove has no advertising or analytics SDK and no crash-reporting service today. Please do not put sensitive information (health, financial account numbers, passwords) into task titles, notes, reflections or messages.
 
 ## 3. How Groove uses data
 
@@ -84,9 +86,11 @@ If you use Friends, the people you connect with also receive some of your data, 
 ## 5. AI features (optional, off until you turn them on)
 
 - AI is off by default. Groove makes no AI request until you read the consent screen and agree. You can withdraw consent in Settings at any time; AI calls stop.
-- When you ask for an AI feature, the Groove server sends Anthropic the data that feature needs. For prioritizing and planning your day: your open task titles, due dates, estimates and priority settings. Planning your day also sends your habit names, their "tiny" versions and target times, and the time you have available. For the weekly summary: titles of tasks you completed that week, habit names and how often you did them, and weekly totals, including focus time. Your time zone and relevant dates are included. Your weekly reflections are sent only if you separately switch that on. Task notes, your device calendar events and your study notes are not sent. Friends data is not used for these features.
+- When you ask for an AI feature, the Groove server sends Anthropic the data that feature needs. For prioritizing and planning your day: your open task titles, due dates, estimates and priority settings. Planning your day also sends your habit names, their "tiny" versions and target times, and the time you have available. For the weekly summary: titles of tasks you completed that week, habit names and how often you did them, and weekly totals, including focus time. Your time zone and relevant dates are included. Your weekly reflections are sent only if you separately switch that on. Task notes, your device calendar events, your calendar link and your study notes are not sent. If you added a calendar event as a task, its title and date are sent like those of any other task. Friends data is not used for these features.
 - Groove does not add your email address, name or user ID to the AI request. Anything you typed into a title or other field that is sent, including names, goes with it.
 - **Assignment planner:** the text you paste or type, and any PDF or photos you choose, are sent to Anthropic to produce a plan (a list of small, dated steps). If you add a Word (.docx) file, your phone reads the text in the body of the document and puts it in the text box. The file itself is not uploaded, and pictures, headers, footers and comments are left out. The text in the box is sent when you ask for the plan. Groove does not store your files or the text you submitted. Groove stores the plan you accept (step titles, dates and notes) and the AI's response for up to 30 days. Please do not use documents containing sensitive personal information about other people.
+- **Syllabus scan:** the text you paste and any PDF or photos you choose are sent to Anthropic to find names, classes and dates. Word files are handled as described for the assignment planner. Groove does not store your files or the text you submitted. The list it finds comes back to your phone for you to check and is kept with the AI's responses for up to 30 days. Only the items you add become tasks.
+- **Brain dump:** the text you type or dictate is sent to Anthropic and turned into a list of tasks. Dictation is done by your phone's keyboard; Groove does not record sound. Groove does not store the text you submitted. The list, which can be close to your own words, is kept with the AI's responses for up to 30 days. Only the items you add become tasks.
 - AI answers are suggestions. Nothing changes in your account unless you tap to accept it.
 - Retention at Groove: the AI's response is stored for 30 days and then removed. You can also delete stored AI responses in Settings > Data and privacy.
 - Retention and training at Anthropic: Anthropic's published privacy center says that for API customers it automatically deletes inputs and outputs from its backend within 30 days, with exceptions (for example flagged policy violations, or where the law requires). Anthropic's Commercial Terms say Anthropic may not train models on customer content submitted through its services. These are Anthropic's statements and can change; see [Anthropic's terms and privacy center](https://www.anthropic.com/legal/commercial-terms) and [privacy.claude.com](https://privacy.claude.com).
@@ -141,7 +145,7 @@ Friends is optional and separate. This section applies only if Friends is switch
 - **Backups:** deleted data can remain in the hosting provider's backups until they age out, for up to about 30 days.
 - **Web deletion request:** if you cannot open the app, request deletion at https://seanholmes05.github.io/groove-legal/delete-account/ or by email to groovesupportsyou@gmail.com. I will delete your account within 30 days, usually much sooner.
 - **Subscriptions and purchase records elsewhere:** deleting your account does not cancel a store subscription; cancel it in Google Play (or the App Store) first. Google, Apple and RevenueCat may keep their own purchase records. To ask for your RevenueCat record to be removed, email me.
-- **Data on your phone:** deleting your account in the app clears Groove's data on that phone. Signing out removes your study notes, offline queue, calendar sync settings and similar account data. Uninstalling the app removes its data.
+- **Data on your phone:** deleting your account in the app clears Groove's data on that phone. Signing out removes your study notes, offline queue, calendar link, calendar sync settings and similar account data. Uninstalling the app removes its data.
 - **Calendar events added by sync are not removed** by signing out, deleting your account or uninstalling. To remove them, turn sync off first and choose "Remove them", or delete them in your calendar app.
 - **Records I may keep after deletion:** what the law requires, what is in backups as described above, and Friends reports as described in section 5A.
 

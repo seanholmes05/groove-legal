@@ -6,7 +6,7 @@ permalink: /terms/
 # Groove Terms of Use
 
 Effective date: November 25, 2026
-Last updated: December 3, 2026
+Last updated: December 31, 2026
 
 These terms are between you and Sean Holmes, an individual in the United States ("I", "Groove"). By creating an account or using Groove you agree to them and to the [Privacy Policy](https://seanholmes05.github.io/groove-legal/privacy/). If you do not agree, do not use Groove.
 
@@ -58,13 +58,14 @@ AI planning is optional and uses a third-party model provider (see the Privacy P
 Reminders are notifications on your phone and depend on your phone settings, battery and operating system; they may arrive late or not at all. Do not rely on Groove for time-critical or safety-critical reminders. If you allow calendar access, Groove reads your events on your device to display them. If you turn on calendar sync, Groove also adds events for your planned steps and timed tasks to the calendar you choose, and updates or removes the events it added. Sync can fail or fall behind, so do not rely on it as your only record. Events may remain in your calendar after you sign out, delete your account or uninstall; turn sync off and choose to remove them first if you want them gone.
 
 ## 7. Paid features (Groove Plus)
-- Tasks, Today, focus timers, habits and the calendar are free. Groove Plus adds more AI assignment planning beyond a small number of free trial plans. AI features still require you to turn AI on.
+- Tasks, Today, focus timers, habits and the calendar are free. The free plan includes a small number of AI helps a day and a small number of AI plans in total. Groove Plus adds more of both, calendar links, re-planning your whole week, and progress insights. AI features still require you to turn AI on.
 - Where purchases are available in your version of the app, the price of the monthly subscription, the yearly subscription or the semester pass is shown before you buy.
 - Purchases are made through Google Play (or the Apple App Store if you got Groove there) and follow the store's rules. Groove uses RevenueCat to check purchases (see the Privacy Policy).
 - **Monthly and yearly subscriptions renew automatically** until you cancel them in your store account. On Google Play, cancel in your Google Play subscription settings. On the App Store, cancel in your Apple ID account settings at least 24 hours before the period ends.
+- **Free trial.** Where the store offers you a free trial, its length, the price after it and the date of the first charge are shown before you start. The store asks for a payment method. If you do not cancel in your store account before the trial ends, the subscription starts and the store charges you the price shown, and it renews until you cancel. If you cancel during the trial you are not charged, and you keep Groove Plus until the trial ends. The store decides who can have a trial. A trial includes one syllabus scan. You can use the free plan without a trial.
 - **The semester pass** is a one-time purchase that lasts about 4.5 months and does not renew.
 - If you cancel a subscription, Groove Plus normally continues until the end of the period you paid for. Payments and refunds are handled by the store under its policies.
-- Groove Plus has limits on AI planning, including monthly and daily limits and a cap on processing cost, so the service stays affordable. The main monthly limits are shown in the app.
+- Groove Plus has limits on AI features, including monthly and daily limits and a cap on processing cost, so the service stays affordable. The main limits are shown in the app.
 - **Deleting your Groove account does not cancel a store subscription.** Cancel it in the store first, or you may keep being charged.
 - Features and prices may change. A change to a price you already pay follows the store's notice rules.
 
