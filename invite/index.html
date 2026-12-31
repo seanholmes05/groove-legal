@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light dark" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'" />
+    <title>You're invited to Groove</title>
+    <style>
+      :root { --bg: #f9f6f1; --card: #ffffff; --text: #1f2a24; --muted: #55625b; --line: #cfd8d2; --green: #2f6b4f; --cream: #f9f6f1; --focus: #1f4a37; }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg: #141a17; --card: #1e2622; --text: #f1eee8; --muted: #b3beb7; --line: #435048; --focus: #a9d8c0; }
+      }
+      * { box-sizing: border-box; }
+      [hidden] { display: none !important; }
+      body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; overflow-wrap: break-word; }
+      header { background: var(--green); color: var(--cream); padding: 2rem 1.25rem; border-radius: 0 0 1.5rem 1.5rem; }
+      header > *, main { max-width: 34rem; margin-inline: auto; }
+      header p { margin-block: 0; font-weight: 600; }
+      h1 { margin-block: 0.25rem 0; font-size: 1.75rem; line-height: 1.2; }
+      main { padding: 1.25rem; }
+      section { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: 1.25rem; margin-bottom: 1rem; }
+      h2 { margin: 0 0 0.5rem; font-size: 1.125rem; }
+      p { margin: 0 0 0.75rem; }
+      .code { font: 700 min(2.5rem, 9vw)/1.2 ui-monospace, Consolas, monospace; letter-spacing: 0.08em; text-align: center; margin: 0.75rem 0 1rem; user-select: all; overflow-wrap: anywhere; }
+      .button { display: block; width: 100%; min-height: 3rem; padding: 0.75rem 1rem; margin-top: 0.75rem; border: 2px solid var(--green); border-radius: 0.75rem; background: var(--green); color: var(--cream); font: inherit; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer; }
+      .plain { background: transparent; color: var(--text); border-color: var(--line); }
+      .button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+      ol { margin: 0; padding-left: 1.25rem; }
+      .muted { color: var(--muted); margin: 0.75rem 0 0; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p>Groove</p>
+      <h1>You're invited to be friends on Groove</h1>
+    </header>
+    <main>
+      <section id="with-code" aria-labelledby="code-title" hidden>
+        <h2 id="code-title">Your friend's code</h2>
+        <p class="code" id="code"></p>
+        <button class="button plain" id="copy" type="button">Copy code</button>
+        <p class="muted" id="copy-status" role="status"></p>
+      </section>
+      <section id="no-code" aria-labelledby="no-code-title">
+        <h2 id="no-code-title">No code in this link</h2>
+        <p>Ask your friend for their code. It is 8 letters and numbers. You can type it in Groove under Friends.</p>
+      </section>
+      <section aria-labelledby="have-title">
+        <h2 id="have-title">Already have Groove?</h2>
+        <p>Open the app, check the code and tap Send request.</p>
+        <a class="button" id="open" href="groove://friends/enter-code">Open Groove</a>
+      </section>
+      <section aria-labelledby="new-title">
+        <h2 id="new-title">New to Groove?</h2>
+        <ol>
+          <li>Install Groove and create your account.</li>
+          <li>Open Friends and join.</li>
+          <li>Tap Enter a code and type your friend's code. Installing does not carry the code over, so keep it handy.</li>
+        </ol>
+        <a class="button plain" href="https://play.google.com/store/apps/details?id=com.seanholmes.groove" rel="noreferrer">Get it on Google Play</a>
+      </section>
+      <p class="muted">A code works once and stops working 48 hours after it was made.</p>
+    </main>
+    <script>
+      (function () {
+        var byId = function (id) { return document.getElementById(id); };
+
+        // The code sits after the # so the web server never sees it. Only a well-formed one is used, and only as text.
+        // Same rules as the app: I and L read as 1, O reads as 0.
+        function readCode() {
+          var match = /(?:^#|&)code=([^&]{1,32})(?:&|$)/.exec(location.hash);
+          if (!match) return null;
+          var raw;
+          try { raw = decodeURIComponent(match[1]); } catch (e) { return null; }
+          var code = raw.toUpperCase().replace(/[\s-]/g, '').replace(/[IL]/g, '1').replace(/O/g, '0');
+          return /^[0-9A-HJKMNP-TV-Z]{8}$/.test(code) ? code : null;
+        }
+
+        function show() {
+          var code = readCode();
+          byId('with-code').hidden = !code;
+          byId('no-code').hidden = Boolean(code);
+          byId('code').textContent = code || '';
+          byId('copy-status').textContent = '';
+          byId('open').href = 'groove://friends/enter-code' + (code ? '?code=' + code : '');
+        }
+
+        // For browsers without clipboard access: select the code so it can be copied by hand.
+        function selectCode() {
+          var range = document.createRange();
+          range.selectNodeContents(byId('code'));
+          var selection = getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          byId('copy-status').textContent = 'The code is selected. Copy it from here.';
+        }
+
+        byId('copy').addEventListener('click', function () {
+          if (!navigator.clipboard) return selectCode();
+          navigator.clipboard.writeText(byId('code').textContent).then(function () {
+            byId('copy-status').textContent = 'Code copied.';
+          }, selectCode);
+        });
+        addEventListener('hashchange', show);
+        show();
+      })();
+    </script>
+  </body>
+</html>
